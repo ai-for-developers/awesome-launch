@@ -97,6 +97,7 @@ Platforms to showcase and gain visibility.
 - **[Makerpad](https://www.makerpad.co/)** – Community for no-code creators.
 - **[F6S](https://www.f6s.com/)** – Startup platform with investor connections.
 - **[AngelList](https://angel.co/)** – Find investors and promote your startup.
+- **[Vibeshelf](https://vibeshelf.pro/)** – Editorial gallery for vibe-coded and AI-built apps.
 
 ## 🎯 Niche Communities
 
